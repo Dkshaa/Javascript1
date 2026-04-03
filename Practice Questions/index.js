@@ -56,14 +56,14 @@ for (let j=pali.length-1;j>=0;j--){
     // console.log(flattenedArray);
 
 //Flatten nested array using reduce and concat
-    // let arr=[1, [2, [3, 4]], 5];
-    // function flatten(arr){
-    //     return arr.reduce((acc,curr)=>{
-    //         if(Array.isArray(curr)){
-    //             return acc.concat(flatten(curr))
-    //         }else{
-    //             return acc.concat(curr)
-    //         }
-    //     },[])
-    // }
-    // console.log(flatten(arr))
+    let arr=[1, [2, [3, 4]], 5];
+    function flatten(arr){
+        return arr.reduce((acc,curr)=>{
+            if(Array.isArray(curr)){
+                return acc.concat(flatten(curr))
+            }else{
+                return acc.concat(curr)
+            }
+        },[])
+    }
+    console.log(flatten(arr))
